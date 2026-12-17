@@ -380,13 +380,6 @@ Potential enhancements include:
 5. **Enhanced Task Board:** Add richer filtering, pagination, and keyboard-accessible drag-and-drop.
 6. **Expanded Testing:** Introduce automated browser tests and extend CI checks to include formatting, type checks, backend tests, and frontend production builds.
 
-## Submission
-
-**GitHub Repository:** [Sprint Desk — Agile Project Management Tool](https://github.com/Akshaya701/Sprint-Desk)
-
-The repository contains the application source code, setup instructions, API documentation, database schema, architecture notes, design decisions, security considerations, and AI usage disclosure.
-
-**Demo Video:** To be added.
 
 ## License
 
